@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.14.0/mapbox-gl.js"></script>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.14.0/mapbox-gl.css" rel="stylesheet"/>
+   //link to CSS file
+    <link href="style.css" rel="stylesheet"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>missedconnectionsnyc ~ have you found yours?</title>
+</head>
+<body>
+   
+    <div class="sidebar">
+        <div class="heading">
+            <img src="craiglistmissedconnections-gif.gif" alt="Missed Connections NYC" style="height:120px; vertical-align:middle;">
+        </div>
+        <div id="listings" class="listings"></div>
+    </div>
+    <div id="map" class="map"></div>
+
+   //popup content for connection submission form
+    <div id="submission-modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Tell us who you missed...</h2>
+            <form id="missed-connection-form">
+                <input type="hidden" id="form-lat">
+                <input type="hidden" id="form-lng">
+                
+                <label for="title">Title:</label>
+                <input type="text" id="title" placeholder="on the corner of 1st and 2nd st...'" required>
+                
+                <label for="description">What happened? Who where they?</label>
+                <textarea id="description" rows="5" placeholder="Tell us why they're so special" required></textarea>
+                
+                <label for="date">When did this happen?</label>
+                <input type="date" id="date" required>
+                
+                <label for="name">Your Name (optional):</label>
+                <input type="text" id="name" placeholder="Amor Eterno">
+                
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+//link to JS file
+    <script src="index.js"></script>
+</body>
+</html>
